@@ -79,14 +79,3 @@ The included experiment scripts are optional and require the appropriate dataset
 .\.venv\Scripts\python.exe evaluate_in_the_wild.py --check-only
 .\.venv\Scripts\python.exe evaluate_in_the_wild.py
 ```
-
-**Note:** Training overwrites the LFCC-GMM checkpoint. Back it up first. The
-results shown in the app are previously measured pilot results, not a full
-challenge benchmark.
-
-## Notes
-
-The repository includes core experiment scripts. Additional development-set calibration and error-analysis scripts are retained in the separate research archive for more complete reproducibility.
-
-VoiceGuard is a research prototype, not a production authentication system.
-Pre-trained models and third-party code belong to their original authors.
