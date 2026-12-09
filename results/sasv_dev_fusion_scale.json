@@ -1,0 +1,9 @@
+{
+  "asv_scale": 0.2637097145033433,
+  "cm_scale": 6.418525256682862,
+  "n_dev_trials": 300,
+  "seed": 42,
+  "per_class": 100,
+  "asv_threshold": 0.3934553265571594,
+  "cm_threshold": -1.7072129845619202
+}

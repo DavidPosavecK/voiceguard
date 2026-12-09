@@ -1,0 +1,28 @@
+[
+  {
+    "model": "AASIST-L",
+    "n_total": 1000,
+    "n_bonafide": 500,
+    "n_spoof": 500,
+    "eer_percent": 40.6,
+    "roc_auc": 0.6607759999999999,
+    "dev_threshold": -1.7072129845619202,
+    "spoof_accepted_count": 223,
+    "spoof_accepted_percent": 44.6,
+    "bonafide_rejected_count": 183,
+    "bonafide_rejected_percent": 36.6
+  },
+  {
+    "model": "LFCC-GMM",
+    "n_total": 1000,
+    "n_bonafide": 500,
+    "n_spoof": 500,
+    "eer_percent": 42.800000000000004,
+    "roc_auc": 0.631608,
+    "dev_threshold": 1.0838775634765625,
+    "spoof_accepted_count": 52,
+    "spoof_accepted_percent": 10.4,
+    "bonafide_rejected_count": 446,
+    "bonafide_rejected_percent": 89.2
+  }
+]

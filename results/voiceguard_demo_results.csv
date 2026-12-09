@@ -1,0 +1,4 @@
+claimed_speaker,source_speaker,audio_id,trial_type,attack,asv_score,cm_score,asv_only_accept,cm_accept,protected_accept
+LA_0069,LA_0069,LA_D_1293230,target,-,0.7275861501693726,5.75283670425415,True,True,True
+LA_0069,LA_0070,LA_D_1090286,nontarget,-,0.056439317762851715,6.872557640075684,False,True,False
+LA_0069,LA_0069,LA_D_1002910,spoof,A05,0.2402852475643158,-8.695871353149414,False,False,False

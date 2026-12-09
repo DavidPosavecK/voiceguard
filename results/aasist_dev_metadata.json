@@ -1,0 +1,12 @@
+{
+  "model": "AASIST-L pretrained",
+  "dataset": "ASVspoof 2019 LA dev",
+  "seed": 42,
+  "samples_per_class": 200,
+  "total_samples": 400,
+  "checkpoint": "AASIST-L.pth",
+  "eer_percent": 1.0000000000000009,
+  "roc_auc": 0.996875,
+  "pytorch_version": "2.11.0+cu128",
+  "device": "cuda"
+}

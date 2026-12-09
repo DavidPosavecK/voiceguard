@@ -1,0 +1,15 @@
+{
+  "method": "LFCC (20 static + delta + delta2) + 2 GMM, diagonal covariance",
+  "is_official_asvspoof_baseline": false,
+  "seed": 42,
+  "bonafide_train_clips": 1200,
+  "spoof_train_clips": 1200,
+  "gmm_components": 16,
+  "frames_per_clip": 64,
+  "audio_samples": 64600,
+  "train_protocol": "ASVspoof2019.LA.cm.train.trn.txt",
+  "torch": "2.11.0+cu128",
+  "torchaudio": "2.11.0+cu128",
+  "sklearn": "1.9.1",
+  "device": "cuda"
+}

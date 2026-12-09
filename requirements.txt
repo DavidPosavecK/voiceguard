@@ -1,0 +1,14 @@
+# Pokretanje Streamlit demoa, evaluacije i LFCC-GMM skripti.
+# Za CUDA/CPU instalaciju PyTorcha provjeri sluzbeni izbornik: https://pytorch.org/get-started/locally/
+# Verzije s originalnog racunala zabiljezene su u environment-original.txt.
+numpy
+scipy
+torch
+torchaudio
+soundfile
+scikit-learn
+joblib
+speechbrain
+streamlit
+matplotlib
+huggingface_hub

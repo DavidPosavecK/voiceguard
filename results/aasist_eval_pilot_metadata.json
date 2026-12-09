@@ -1,0 +1,28 @@
+{
+  "model": "AASIST-L pretrained",
+  "dataset": "ASVspoof 2019 LA eval",
+  "mode": "pilot",
+  "seed": 42,
+  "samples": 1600,
+  "checkpoint": "AASIST-L.pth",
+  "dev_threshold": -1.7072129845619202,
+  "eer_percent": 1.7692307692307692,
+  "far_percent": 16.923076923076923,
+  "frr_percent": 0.33333333333333337,
+  "attack_false_acceptance_rates": {
+    "A07": 0.31,
+    "A08": 0.0,
+    "A09": 0.0,
+    "A10": 0.7,
+    "A11": 0.01,
+    "A12": 0.31,
+    "A13": 0.12,
+    "A14": 0.0,
+    "A15": 0.12,
+    "A16": 0.02,
+    "A17": 0.23,
+    "A18": 0.31,
+    "A19": 0.07
+  },
+  "pytorch_version": "2.11.0+cu128"
+}

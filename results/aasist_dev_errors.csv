@@ -1,0 +1,5 @@
+audio_id,speaker_id,attack,label,score,predicted,correct
+LA_D_5349360,LA_0101,-,bonafide,-6.238920211791992,spoof,False
+LA_D_8762609,LA_0101,-,bonafide,-5.021154403686523,spoof,False
+LA_D_3641477,LA_0075,A04,spoof,-1.1978528499603271,bonafide,False
+LA_D_5974348,LA_0078,A06,spoof,-1.5560662746429443,bonafide,False

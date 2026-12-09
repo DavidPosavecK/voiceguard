@@ -1,0 +1,8 @@
+{
+  "threshold": 0.3934553265571594,
+  "far": 0.005,
+  "frr": 0.005,
+  "seed": 42,
+  "enrollment_per_speaker": 3,
+  "dataset": "ASVspoof 2019 LA dev"
+}

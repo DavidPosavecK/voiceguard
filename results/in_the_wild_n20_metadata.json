@@ -1,0 +1,21 @@
+{
+  "experiment": "Cross-corpus synthetic voice detection, no fine-tuning",
+  "dataset": "modulate/svd-eval-in-the-wild",
+  "dataset_note": "Modulate evaluation subset of Mueller et al. In-the-Wild; not full original dataset",
+  "dataset_manifest_sha256": "4ad9698f9123bcb3072356c3655e6fe59a0eb98f8dd6f3f23a8858372e1847af",
+  "aasist_checkpoint_sha256": "814331d088032bb4c3fa61cc014789eadeed464209dd094ab3a2dd6ffbdce27a",
+  "lfcc_checkpoint_sha256": "32e10b13ecef7dd56f674bcf17dd9567a3197651d04617ef1c47857ca92734b9",
+  "dev_threshold_files": [
+    "results\\aasist_dev_threshold.json",
+    "results\\lfcc_dev_threshold.json"
+  ],
+  "thresholds": {
+    "aasist_l": -1.7072129845619202,
+    "lfcc_gmm": 1.0838775634765625
+  },
+  "seed": 42,
+  "limit": 20,
+  "torch_version": "2.11.0+cu128",
+  "note": "Detector-only evaluation; EER derived from scores, FAR/FRR from fixed prior ASVspoof dev thresholds; no threshold fitting here. Pretraining corpus overlap has not been independently excluded.",
+  "utc_created": "2026-12-09T10:57:02.838695+00:00"
+}

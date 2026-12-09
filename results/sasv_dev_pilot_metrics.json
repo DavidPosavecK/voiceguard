@@ -1,0 +1,39 @@
+{
+  "split": "dev",
+  "mode": "pilot",
+  "seed": 42,
+  "per_class": 100,
+  "number_of_trials": 300,
+  "asv_threshold": 0.3934553265571594,
+  "cm_threshold": -1.7072129845619202,
+  "fusion": "min((ASV-T_ASV)/std_ASV_dev, (CM-T_CM)/std_CM_dev)",
+  "dev_fusion_scale": "C:\\voiceguard\\results\\sasv_dev_fusion_scale.json",
+  "rates": {
+    "target": {
+      "n": 100,
+      "asv_accept_percent": 99.0,
+      "voiceguard_accept_percent": 99.0
+    },
+    "nontarget": {
+      "n": 100,
+      "asv_accept_percent": 2.0,
+      "voiceguard_accept_percent": 2.0
+    },
+    "spoof": {
+      "n": 100,
+      "asv_accept_percent": 45.0,
+      "voiceguard_accept_percent": 0.0
+    }
+  },
+  "asv_eer_percent": {
+    "sasv": 12.0000000000001,
+    "sv": 0.9999999999990303,
+    "spf": 19.000000000188155
+  },
+  "voiceguard_eer_percent": {
+    "sasv": 0.9999999999990303,
+    "sv": 0.9999999999990303,
+    "spf": 0.0
+  },
+  "torch_version": "2.11.0+cu128"
+}

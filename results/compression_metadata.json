@@ -1,0 +1,32 @@
+{
+  "dataset": "ASVspoof 2019 LA eval",
+  "source": "aasist_eval_pilot_scores.csv",
+  "seed": 42,
+  "n_bonafide": 50,
+  "n_per_attack": 20,
+  "conditions": [
+    "clean",
+    "mp3_64k",
+    "aac_64k"
+  ],
+  "codec_params": {
+    "mp3_64k": [
+      "libmp3lame",
+      "64k",
+      ".mp3"
+    ],
+    "aac_64k": [
+      "aac",
+      "64k",
+      ".m4a"
+    ]
+  },
+  "asv_checkpoint_sha256": "814331d088032bb4c3fa61cc014789eadeed464209dd094ab3a2dd6ffbdce27a",
+  "lfcc_checkpoint_sha256": "32e10b13ecef7dd56f674bcf17dd9567a3197651d04617ef1c47857ca92734b9",
+  "thresholds": {
+    "aasist": -1.7072129845619202,
+    "lfcc_gmm": 1.0838775634765625
+  },
+  "torch_version": "2.11.0+cu128",
+  "note": "Exploratory paired eval subset; no threshold tuning on eval. FFmpeg may introduce encoder delay; this is a compression/decode pipeline, not the official ASVspoof 2021 DF protocol."
+}

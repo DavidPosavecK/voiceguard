@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Datasets and locally cached speaker model
+*.wav
+*.flac
+*.mp3
+*.aac
+*.m4a
+*.zip
+*.7z
+*.tar
+*.gz
+pretrained_models/
+offline_models/
+local_demo_audio/
+data/LA/LA/ASVspoof2019_LA_train/
+data/LA/LA/ASVspoof2019_LA_dev/
+data/LA/LA/ASVspoof2019_LA_eval/
+data/in_the_wild_eval/
+
+# Temporary files
+RELEASE_CHECK.txt
+*.log
+.DS_Store
+Thumbs.db
+
+RELEASE_CHECK.txt
+release_checksums.json
